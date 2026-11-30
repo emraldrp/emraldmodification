@@ -1,0 +1,24 @@
+{
+  "TeamKey": "legal",
+  "Flags": [
+    "default"
+  ],
+  "Color": "0.208,0.651,0.349,1",
+  "Salary": 100,
+  "Max": 0,
+  "HasLicense": false,
+  "NeedVote": false,
+  "DemoteOnRespawn": false,
+  "RequiredLevel": 0,
+  "AllowedGroups": [],
+  "Permission": null,
+  "ShopKeys": [],
+  "WeaponKeys": [],
+  "Ammo": [],
+  "Armor": 0,
+  "Outfits": [],
+  "AvailableClothing": [],
+  "Order": 100,
+  "__references": [],
+  "__version": 0
+}

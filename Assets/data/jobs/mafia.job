@@ -1,0 +1,35 @@
+{
+  "TeamKey": "orgs",
+  "Color": "0.08837,0.08837,0.08837,1",
+  "Salary": 100,
+  "Max": 4,
+  "HasLicense": false,
+  "NeedVote": false,
+  "DemoteOnRespawn": false,
+  "RequiredLevel": 0,
+  "AllowedGroups": [],
+  "Permission": null,
+  "ShopKeys": [],
+  "WeaponKeys": [],
+  "Ammo": [],
+  "Armor": 0,
+  "Outfits": [
+    {
+      "Clothing": [
+        "models/citizen_clothes/hat/flatcap/flatcap.clothing",
+        "ducksworkshop.mobbosstop",
+        "ducksworkshop.mobbosspants",
+        "ducksworkshop.mobbossshoes"
+      ]
+    }
+  ],
+  "AvailableClothing": [
+    "models/citizen_clothes/hat/flatcap/flatcap.clothing",
+    "ducksworkshop.mobbosstop",
+    "ducksworkshop.mobbosspants",
+    "ducksworkshop.mobbossshoes"
+  ],
+  "Order": 98,
+  "__references": [],
+  "__version": 0
+}

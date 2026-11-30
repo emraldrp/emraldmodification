@@ -1,0 +1,29 @@
+{
+  "TeamKey": "legal",
+  "Color": "0.208,0.651,0.349,1",
+  "Salary": 250,
+  "Max": 4,
+  "HasLicense": true,
+  "NeedVote": false,
+  "DemoteOnRespawn": false,
+  "RequiredLevel": 1,
+  "AllowedGroups": [],
+  "Permission": null,
+  "ShopKeys": [
+    "checker",
+    "stunstick",
+    "surveillance_camera",
+    "surveillance_monitor"
+  ],
+  "WeaponKeys": [
+    "checker",
+    "stunstick"
+  ],
+  "Ammo": [],
+  "Armor": 0,
+  "Outfits": [],
+  "AvailableClothing": [],
+  "Order": 95,
+  "__references": [],
+  "__version": 0
+}

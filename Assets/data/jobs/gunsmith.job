@@ -1,0 +1,39 @@
+{
+  "TeamKey": "legal",
+  "Color": "0.875,0.475,0.125,1",
+  "Salary": 200,
+  "Max": 2,
+  "HasLicense": false,
+  "NeedVote": false,
+  "DemoteOnRespawn": false,
+  "RequiredLevel": 0,
+  "AllowedGroups": [],
+  "Permission": null,
+  "ShopKeys": [
+    "usp",
+    "colt1911",
+    "revolver",
+    "mp5",
+    "trenchknife",
+    "ammo_pistol",
+    "ammo_smg",
+    "armor",
+    "surveillance_camera",
+    "surveillance_monitor"
+  ],
+  "WeaponKeys": [],
+  "Ammo": [],
+  "Armor": 0,
+  "Outfits": [
+    {
+      "Clothing": [
+        "y9j.worksuit",
+        "models/citizen_clothes/shoes/boots/black_boots.clothing"
+      ]
+    }
+  ],
+  "AvailableClothing": [],
+  "Order": 97,
+  "__references": [],
+  "__version": 0
+}

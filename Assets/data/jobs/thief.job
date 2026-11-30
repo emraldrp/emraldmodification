@@ -1,0 +1,42 @@
+{
+  "TeamKey": "illegal",
+  "Color": "0.659,0,0,1",
+  "Salary": 50,
+  "Max": 2,
+  "HasLicense": false,
+  "NeedVote": false,
+  "DemoteOnRespawn": false,
+  "RequiredLevel": 0,
+  "AllowedGroups": [],
+  "Permission": null,
+  "ShopKeys": [
+    "blue_printer",
+    "red_printer",
+    "green_printer",
+    "yellow_printer",
+    "purple_printer",
+    "printer_battery",
+    "printer_fan"
+  ],
+  "WeaponKeys": [
+    "lockpick",
+    "keypadcracker"
+  ],
+  "Ammo": [],
+  "Armor": 0,
+  "Outfits": [
+    {
+      "Clothing": [
+        "models/citizen_clothes/hat/balaclava/balaclava.clothing",
+        "models/citizen_clothes/shoes/boots/black_boots.clothing",
+        "models/citizen_clothes/trousers/trackiebottoms/trackie_bottoms_black.clothing",
+        "models/citizen_clothes/jacket/hoodie/hoodie_black.clothing",
+        "models/citizen_clothes/gloves/rubber_gloves/rubber_gloves_black.clothing"
+      ]
+    }
+  ],
+  "AvailableClothing": [],
+  "Order": 100,
+  "__references": [],
+  "__version": 0
+}

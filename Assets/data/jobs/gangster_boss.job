@@ -1,0 +1,61 @@
+{
+  "TeamKey": "orgs",
+  "Color": "0.30588,0.30588,0.30588,1",
+  "Salary": 150,
+  "Max": 1,
+  "HasLicense": false,
+  "NeedVote": false,
+  "DemoteOnRespawn": false,
+  "RequiredLevel": 0,
+  "AllowedGroups": [],
+  "Permission": null,
+  "ShopKeys": [
+    "surveillance_camera",
+    "surveillance_monitor"
+  ],
+  "WeaponKeys": [],
+  "Ammo": [],
+  "Armor": 0,
+  "Outfits": [
+    {
+      "Clothing": [
+        "glitchworkshop.skeletonbandana",
+        "models/citizen_clothes/trousers/jeans/jeans_black.clothing",
+        "igorr.ogpantsred",
+        "luke.varsityjacket",
+        "models/citizen_clothes/shirt/polo_shirt/polo_shirt_white.clothing",
+        "models/citizen_clothes/shoes/sneakers/sneakers.clothing"
+      ]
+    },
+    {
+      "Clothing": [
+        "glitchworkshop.skeletonbandana",
+        "models/citizen_clothes/trousers/jeans/jeans_black.clothing",
+        "igorr.ogpantsred",
+        "luke.varsityjacket",
+        "models/citizen_clothes/shirt/polo_shirt/polo_shirt_white.clothing",
+        "models/citizen_clothes/shoes/sneakers/sneakers.clothing",
+        "models/citizen_clothes/gloves/rubber_gloves/rubber_gloves_black.clothing"
+      ]
+    },
+    {
+      "Clothing": [
+        "glitchworkshop.skeletonbandana",
+        "models/citizen_clothes/trousers/jeans/jeans_black.clothing",
+        "igorr.ogpantsred",
+        "luke.varsityjacket",
+        "models/citizen_clothes/shirt/polo_shirt/polo_shirt_white.clothing",
+        "models/citizen_clothes/shoes/sneakers/sneakers.clothing",
+        "ximikworkshop.knuckles"
+      ]
+    }
+  ],
+  "AvailableClothing": [
+    "models/citizen_clothes/jacket/hoodie/hoodie_black.clothing",
+    "models/citizen_clothes/hat/balaclava/balaclava.clothing",
+    "igorr.sportsbandage"
+  ],
+  "Order": 99,
+  "__references": [],
+  "__version": 0
+}

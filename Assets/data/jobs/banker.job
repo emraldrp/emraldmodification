@@ -1,0 +1,33 @@
+{
+  "TeamKey": "legal",
+  "Color": "0.831,0.686,0.216,1",
+  "Salary": 150,
+  "Max": 2,
+  "HasLicense": false,
+  "NeedVote": false,
+  "DemoteOnRespawn": true,
+  "RequiredLevel": 0,
+  "AllowedGroups": [],
+  "Permission": null,
+  "ShopKeys": [
+    "surveillance_camera",
+    "surveillance_monitor"
+  ],
+  "WeaponKeys": [],
+  "Ammo": [],
+  "Armor": 0,
+  "Outfits": [
+    {
+      "Clothing": [
+        "stinnnaler.clerkshirt",
+        "glitchworkshop.numbercruncherwristwatch",
+        "myndari.checkeredcommuters",
+        "models/citizen_clothes/trousers/smarttrousers/trousers.smart.clothing"
+      ]
+    }
+  ],
+  "AvailableClothing": [],
+  "Order": 96,
+  "__references": [],
+  "__version": 0
+}
