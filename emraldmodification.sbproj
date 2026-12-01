@@ -14,6 +14,7 @@
   "IsStandaloneOnly": false,
   "Metadata": {
     "ParentPackage": "emrald.darkrp",
-    "WorkshopTags": []
+    "WorkshopTags": [],
+    "WorkshopId": 3848825053
   }
 }
