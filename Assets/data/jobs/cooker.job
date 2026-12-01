@@ -1,0 +1,35 @@
+{
+  "TeamKey": "legal",
+  "Color": "0.918,0.58,0.122,1",
+  "Salary": 150,
+  "Max": 2,
+  "HasLicense": false,
+  "NeedVote": false,
+  "DemoteOnRespawn": false,
+  "RequiredLevel": 0,
+  "AllowedGroups": [],
+  "Permission": null,
+  "ShopKeys": [
+    "pizza",
+    "burger",
+    "surveillance_camera",
+    "surveillance_monitor"
+  ],
+  "WeaponKeys": [],
+  "Ammo": [],
+  "Armor": 0,
+  "Outfits": [
+    {
+      "Clothing": [
+        "models/citizen_clothes/shirt/chef_shirt/chef_shirt.clothing",
+        "models/citizen_clothes/hat/chefs_hat/chefs_hat.clothing",
+        "models/citizen_clothes/trousers/jeans/jeans.clothing",
+        "igorr.ogshoesblack"
+      ]
+    }
+  ],
+  "AvailableClothing": [],
+  "Order": 99,
+  "__references": [],
+  "__version": 0
+}

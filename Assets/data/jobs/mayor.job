@@ -1,0 +1,35 @@
+{
+  "TeamKey": "government",
+  "Flags": [
+    "mayor"
+  ],
+  "Color": "0.412,0,0,1",
+  "Salary": 700,
+  "Max": 1,
+  "HasLicense": false,
+  "NeedVote": true,
+  "DemoteOnRespawn": true,
+  "RequiredLevel": 0,
+  "AllowedGroups": [],
+  "Permission": null,
+  "ShopKeys": [],
+  "WeaponKeys": [],
+  "Ammo": [],
+  "Armor": 0,
+  "Outfits": [
+    {
+      "Clothing": [
+        "myndari.checkeredcommuters",
+        "ducksworkshop.mobbosspants",
+        "glitchworkshop.financebroearpiece",
+        "clothes/white_shirt/white_shirt.clothing",
+        "models/citizen_clothes/jumper/sleeveless_jumper/sleeveless_jumper_red.clothing",
+        "models/citizen_clothes/watch/modern_watch/modern_watch.clothing"
+      ]
+    }
+  ],
+  "AvailableClothing": [],
+  "Order": 98,
+  "__references": [],
+  "__version": 0
+}

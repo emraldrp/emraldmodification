@@ -1,0 +1,15 @@
+{
+  "Color": "1,0.78,0,1",
+  "ShopKeys": [
+    "blue_printer",
+    "green_printer",
+    "purple_printer",
+    "red_printer",
+    "yellow_printer",
+    "printer_battery",
+    "printer_fan"
+  ],
+  "Order": 7,
+  "__references": [],
+  "__version": 0
+}

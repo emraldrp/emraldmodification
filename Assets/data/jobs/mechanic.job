@@ -1,0 +1,37 @@
+{
+  "TeamKey": "legal",
+  "Flags": [
+    "mechanic"
+  ],
+  "Color": "0.35,0.55,0.85,1",
+  "Salary": 150,
+  "Max": 3,
+  "HasLicense": false,
+  "NeedVote": false,
+  "DemoteOnRespawn": false,
+  "RequiredLevel": 0,
+  "AllowedGroups": [],
+  "Permission": null,
+  "ShopKeys": [
+    "surveillance_camera",
+    "surveillance_monitor"
+  ],
+  "WeaponKeys": [
+    "wrench",
+    "clipboard"
+  ],
+  "Ammo": [],
+  "Armor": 0,
+  "Outfits": [
+    {
+      "Clothing": [
+        "y9j.worksuit",
+        "models/citizen_clothes/shoes/boots/black_boots.clothing"
+      ]
+    }
+  ],
+  "AvailableClothing": [],
+  "Order": 96,
+  "__references": [],
+  "__version": 0
+}

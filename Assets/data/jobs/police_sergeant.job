@@ -1,0 +1,52 @@
+{
+  "TeamKey": "police",
+  "Flags": [
+    "police"
+  ],
+  "Color": "0.282,0.275,0.847,1",
+  "Salary": 500,
+  "Max": 2,
+  "HasLicense": true,
+  "NeedVote": false,
+  "DemoteOnRespawn": false,
+  "RequiredLevel": 3,
+  "AllowedGroups": [],
+  "Permission": null,
+  "ShopKeys": [],
+  "WeaponKeys": [
+    "usp",
+    "mp5",
+    "checker",
+    "batram",
+    "stunstick",
+    "arrest_stick",
+    "unarrest_stick",
+    "keypadcracker"
+  ],
+  "Ammo": [
+    {
+      "AmmoKey": "pistol",
+      "Amount": 90
+    },
+    {
+      "AmmoKey": "smg",
+      "Amount": 90
+    }
+  ],
+  "Armor": 100,
+  "ArmorVest": "models/citizen_clothes/vest/tactical_vest/models/tactical_vest.clothing",
+  "Outfits": [
+    {
+      "Clothing": [
+        "models/citizen_clothes/shoes/boots/black_boots.clothing",
+        "raf.sheriffshirt",
+        "raf.sheriffpants",
+        "models/citizen_clothes/hat/police_hat/police_hat.clothing"
+      ]
+    }
+  ],
+  "AvailableClothing": [],
+  "Order": 99,
+  "__references": [],
+  "__version": 0
+}

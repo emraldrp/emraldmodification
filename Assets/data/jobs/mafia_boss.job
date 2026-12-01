@@ -1,0 +1,35 @@
+{
+  "TeamKey": "orgs",
+  "Color": "0.08627,0.08627,0.08627,1",
+  "Salary": 150,
+  "Max": 1,
+  "HasLicense": false,
+  "NeedVote": false,
+  "DemoteOnRespawn": false,
+  "RequiredLevel": 0,
+  "AllowedGroups": [],
+  "Permission": null,
+  "ShopKeys": [
+    "surveillance_camera",
+    "surveillance_monitor"
+  ],
+  "WeaponKeys": [],
+  "Ammo": [],
+  "Armor": 0,
+  "Outfits": [
+    {
+      "Clothing": [
+        "ducksworkshop.mobbossfedora",
+        "ducksworkshop.mobbosstop",
+        "ducksworkshop.mobbosspants",
+        "ducksworkshop.mobbossshoes",
+        "raf.highrollerwatch1",
+        "glitchworkshop.someoneelsesweddingring"
+      ]
+    }
+  ],
+  "AvailableClothing": [],
+  "Order": 97,
+  "__references": [],
+  "__version": 0
+}

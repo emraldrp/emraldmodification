@@ -1,0 +1,21 @@
+{
+    "job.banker.title": "Banqueiro",
+    "job.citizen.title": "Cidadão",
+    "job.cooker.title": "Cozinheiro",
+    "job.gunsmith.title": "Armeiro",
+    "job.illegal_gunsmith.title": "Armeiro ilegal",
+    "job.mayor.title": "Prefeito",
+    "job.mayor_guard.title": "Guarda do prefeito",
+    "job.mayor_secretary.title": "Secretário do prefeito",
+    "job.mechanic.title": "Mecânico",
+    "job.police_chief.title": "Comissário",
+    "job.police_officer.title": "Policial",
+    "job.police_sergeant.title": "Sargento de polícia",
+    "job.securityguard.title": "Segurança",
+    "team.funs.title": "Profissões divertidas",
+    "team.government.title": "Governo",
+    "team.illegal.title": "Profissões ilegais",
+    "team.legal.title": "Profissões legais",
+    "team.orgs.title": "Organizações",
+    "team.police.title": "Serviços públicos"
+}
