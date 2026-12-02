@@ -1,0 +1,235 @@
+{
+  "job.banker.title": {
+    "en": "Banker",
+    "fr": "Banquier",
+    "de": "Bankier",
+    "es": "Banquero",
+    "pt": "Banqueiro"
+  },
+  "job.banker.description": {
+    "en": "Secure citizens' printers in the bank vault for a cut of their earnings. Hire bodyguards to defend against heists.",
+    "fr": "Sécuriser les printers des citoyens dans le coffre de la banque contre une commission. Embauche des gardes du corps pour défendre la banque des braquages."
+  },
+  "job.citizen.title": {
+    "en": "Citizen",
+    "fr": "Citoyen",
+    "de": "Bürger",
+    "es": "Ciudadano",
+    "pt": "Cidadão"
+  },
+  "job.citizen.description": {
+    "en": "A regular citizen trying to make a living in the city.",
+    "fr": "Un citoyen ordinaire qui essaie de gagner sa vie en ville."
+  },
+  "job.cooker.title": {
+    "en": "Cook",
+    "fr": "Cuisinier",
+    "de": "Koch",
+    "es": "Cocinero",
+    "pt": "Cozinheiro"
+  },
+  "job.cooker.description": {
+    "en": "Prepare and sell food to hungry citizens.",
+    "fr": "Préparer et vendre de la nourriture aux citoyens affamés."
+  },
+  "job.gangster.title": {
+    "en": "Gangster",
+    "fr": "Gangster"
+  },
+  "job.gangster.description": {
+    "en": "Run the streets and do the dirty work for the boss.",
+    "fr": "Faire le sale boulot pour le chef du gang."
+  },
+  "job.gangster_boss.title": {
+    "en": "Gangster Boss",
+    "fr": "Chef de Gang"
+  },
+  "job.gangster_boss.description": {
+    "en": "Lead a street gang and control territory.",
+    "fr": "Diriger un gang de rue et contrôler le territoire."
+  },
+  "job.gunsmith.title": {
+    "en": "Gunsmith",
+    "fr": "Armurier",
+    "de": "Waffenhändler",
+    "es": "Armero",
+    "pt": "Armeiro"
+  },
+  "job.gunsmith.description": {
+    "en": "Craft and sell weapons and ammunition legally.",
+    "fr": "Fabriquer et vendre des armes et munitions légalement."
+  },
+  "job.hitman.title": {
+    "en": "Hitman",
+    "fr": "Tueur à gage"
+  },
+  "job.hitman.description": {
+    "en": "Get paid to kill people. Players pay you to take out their enemies.",
+    "fr": "Sois payé pour tuer. Les joueurs t'embauchent pour éliminer leurs ennemis."
+  },
+  "job.illegal_gunsmith.title": {
+    "en": "Illegal Gunsmith",
+    "fr": "Armurier illégal",
+    "de": "Illegaler Waffenhändler",
+    "es": "Armero ilegal",
+    "pt": "Armeiro ilegal"
+  },
+  "job.illegal_gunsmith.description": {
+    "en": "Craft and sell weapons on the black market.",
+    "fr": "Fabriquer et vendre des armes au marché noir."
+  },
+  "job.mafia.title": {
+    "en": "Mafia",
+    "fr": "Mafia"
+  },
+  "job.mafia.description": {
+    "en": "Follow the boss's orders and expand the family's influence.",
+    "fr": "Suivre les ordres du parrain et étendre l'influence de la famille."
+  },
+  "job.mafia_boss.title": {
+    "en": "Mafia Boss",
+    "fr": "Parrain de la Mafia"
+  },
+  "job.mafia_boss.description": {
+    "en": "Lead the mafia organization from the shadows.",
+    "fr": "Diriger l'organisation mafieuse depuis l'ombre."
+  },
+  "job.mayor.title": {
+    "en": "Mayor",
+    "fr": "Maire",
+    "de": "Bürgermeister",
+    "es": "Alcalde",
+    "pt": "Prefeito"
+  },
+  "job.mayor.description": {
+    "en": "Govern the city, create laws and manage public funds.",
+    "fr": "Gouverner la ville, créer des lois et gérer les fonds publics."
+  },
+  "job.mayor_guard.title": {
+    "en": "Mayor's Guard",
+    "fr": "Garde du maire",
+    "de": "Leibwächter des Bürgermeisters",
+    "es": "Guardia del alcalde",
+    "pt": "Guarda do prefeito"
+  },
+  "job.mayor_guard.description": {
+    "en": "Protect the mayor at all costs.",
+    "fr": "Protéger le maire à tout prix."
+  },
+  "job.mayor_secretary.title": {
+    "en": "Mayor's Secretary",
+    "fr": "Secrétaire du maire",
+    "de": "Sekretär des Bürgermeisters",
+    "es": "Secretario del alcalde",
+    "pt": "Secretário do prefeito"
+  },
+  "job.mayor_secretary.description": {
+    "en": "Assist the mayor with administrative duties.",
+    "fr": "Assister le maire dans ses tâches administratives."
+  },
+  "job.mechanic.title": {
+    "en": "Mechanic",
+    "fr": "Mécanicien",
+    "de": "Mechaniker",
+    "es": "Mecánico",
+    "pt": "Mecânico"
+  },
+  "job.police_chief.title": {
+    "en": "Police Chief",
+    "fr": "Commissaire",
+    "de": "Kommissar",
+    "es": "Comisario",
+    "pt": "Comissário"
+  },
+  "job.police_chief.description": {
+    "en": "Lead the police force and maintain order in the city.",
+    "fr": "Diriger la police et maintenir l'ordre dans la ville."
+  },
+  "job.police_officer.title": {
+    "en": "Police Officer",
+    "fr": "Policier",
+    "de": "Polizist",
+    "es": "Policía",
+    "pt": "Policial"
+  },
+  "job.police_officer.description": {
+    "en": "Enforce the law and protect citizens from criminals.",
+    "fr": "Faire respecter la loi et protéger les citoyens des criminels."
+  },
+  "job.police_sergeant.title": {
+    "en": "Police Sergeant",
+    "fr": "Sergent de police",
+    "de": "Polizeisergeant",
+    "es": "Sargento de policía",
+    "pt": "Sargento de polícia"
+  },
+  "job.police_sergeant.description": {
+    "en": "Mid-rank officer authorized to carry submachine guns and lead small patrols.",
+    "fr": "Officier de rang intermédiaire autorisé à porter une mitraillette et à diriger de petites patrouilles."
+  },
+  "job.securityguard.title": {
+    "en": "Security Guard",
+    "fr": "Agent de sécurité",
+    "de": "Sicherheitsbeamter",
+    "es": "Guardia de seguridad",
+    "pt": "Segurança"
+  },
+  "job.securityguard.description": {
+    "en": "Protect buildings and businesses from intruders.",
+    "fr": "Protéger les bâtiments et commerces contre les intrus."
+  },
+  "job.thief.title": {
+    "en": "Thief",
+    "fr": "Voleur"
+  },
+  "job.thief.description": {
+    "en": "Steal from others and live outside the law.",
+    "fr": "Voler les autres et vivre en dehors de la loi."
+  },
+  "team.funs.title": {
+    "en": "Fun Jobs",
+    "fr": "Métiers amusants",
+    "de": "Spaß-Berufe",
+    "es": "Trabajos divertidos",
+    "pt": "Profissões divertidas"
+  },
+  "team.government.title": {
+    "en": "Government",
+    "fr": "Gouvernement",
+    "de": "Regierung",
+    "es": "Gobierno",
+    "pt": "Governo"
+  },
+  "team.illegal.title": {
+    "en": "Illegal Jobs",
+    "fr": "Métiers illégaux",
+    "de": "Illegale Berufe",
+    "es": "Trabajos ilegales",
+    "pt": "Profissões ilegais"
+  },
+  "team.legal.title": {
+    "en": "Legal Jobs",
+    "fr": "Légaux",
+    "de": "Legale Berufe",
+    "es": "Trabajos legales",
+    "pt": "Profissões legais"
+  },
+  "team.orgs.title": {
+    "en": "Organizations",
+    "fr": "Organisations",
+    "de": "Organisationen",
+    "es": "Organizaciones",
+    "pt": "Organizações"
+  },
+  "team.police.title": {
+    "en": "Public Services",
+    "fr": "Services publics",
+    "de": "Öffentliche Dienste",
+    "es": "Servicios públicos",
+    "pt": "Serviços públicos"
+  },
+  "team.public.title": {
+    "en": "Public",
+    "fr": "Public"
+  }
+}
