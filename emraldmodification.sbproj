@@ -12,6 +12,9 @@
   "EditorReferences": null,
   "Mounts": null,
   "IsStandaloneOnly": false,
+  "AI": {
+    "EnableMcpCommunication": true
+  },
   "Metadata": {
     "ParentPackage": "emrald.darkrp",
     "WorkshopTags": [],
