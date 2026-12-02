@@ -11,7 +11,7 @@ and publish it as your own addon to give your server its own jobs.
 |---|---|
 | `Assets/data/jobs/` | Jobs (`.job`): team, salary, slots, access, weapons, outfits |
 | `Assets/data/teams/` | Teams (`.team`): the groups of jobs shown in the job menu |
-| `Assets/localization/<lang>/emraldmodification.json` | Titles and descriptions of the jobs and teams |
+| `Assets/localization/emraldmodification.lang` | Titles and descriptions of the jobs and teams, every language in one file (s&box `.lang` format: key, then one text per language code) |
 
 A definition's key is its file name (`police_officer.job` is the job `police_officer`). Doors reserved to a job,
 spawn points and other addons refer to jobs and teams by these keys, so keep the names when you edit a file.
