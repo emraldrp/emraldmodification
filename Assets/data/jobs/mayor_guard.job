@@ -18,7 +18,8 @@
   "WeaponKeys": [
     "usp",
     "checker",
-    "stunstick"
+    "stunstick",
+    "radio"
   ],
   "Ammo": [
     {

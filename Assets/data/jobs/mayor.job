@@ -13,7 +13,9 @@
   "AllowedGroups": [],
   "Permission": null,
   "ShopKeys": [],
-  "WeaponKeys": [],
+  "WeaponKeys": [
+    "radio"
+  ],
   "Ammo": [],
   "Armor": 0,
   "Outfits": [

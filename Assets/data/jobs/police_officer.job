@@ -20,7 +20,8 @@
     "stunstick",
     "arrest_stick",
     "unarrest_stick",
-    "keypadcracker"
+    "keypadcracker",
+    "radio"
   ],
   "Ammo": [
     {
