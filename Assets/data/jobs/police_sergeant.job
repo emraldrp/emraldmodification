@@ -47,6 +47,11 @@
   ],
   "AvailableClothing": [],
   "Order": 99,
+  "AgendaKey": "police",
+  "AgendaWriter": false,
+  "TeamChats": [
+    "public_service"
+  ],
   "__references": [],
   "__version": 0
 }

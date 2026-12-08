@@ -56,6 +56,11 @@
     "igorr.sportsbandage"
   ],
   "Order": 99,
+  "AgendaKey": "gangsters",
+  "AgendaWriter": true,
+  "TeamChats": [
+    "gangsters"
+  ],
   "__references": [],
   "__version": 0
 }

@@ -231,5 +231,26 @@
   "team.public.title": {
     "en": "Public",
     "fr": "Public"
+  },
+  "agenda.police.title": {
+    "en": "Police agenda",
+    "fr": "Agenda de la police",
+    "de": "Polizei-Agenda",
+    "es": "Agenda de la policía",
+    "pt": "Agenda da polícia"
+  },
+  "agenda.gangsters.title": {
+    "en": "Gangsters' agenda",
+    "fr": "Agenda des gangsters",
+    "de": "Gangster-Agenda",
+    "es": "Agenda de los gánsteres",
+    "pt": "Agenda dos gângsteres"
+  },
+  "agenda.mafia.title": {
+    "en": "Mafia agenda",
+    "fr": "Agenda de la mafia",
+    "de": "Mafia-Agenda",
+    "es": "Agenda de la mafia",
+    "pt": "Agenda da máfia"
   }
 }

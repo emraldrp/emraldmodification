@@ -30,6 +30,11 @@
     "ducksworkshop.mobbossshoes"
   ],
   "Order": 98,
+  "AgendaKey": "mafia",
+  "AgendaWriter": false,
+  "TeamChats": [
+    "mafia"
+  ],
   "__references": [],
   "__version": 0
 }
