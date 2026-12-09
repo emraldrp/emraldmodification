@@ -1,0 +1,39 @@
+{
+  "TeamKey": "legal",
+  "Flags": [
+    "medic"
+  ],
+  "Color": "0.902,0.255,0.322,1",
+  "Salary": 200,
+  "Max": 3,
+  "HasLicense": false,
+  "NeedVote": false,
+  "DemoteOnRespawn": false,
+  "RequiredLevel": 0,
+  "AllowedGroups": [],
+  "Permission": null,
+  "ShopKeys": [
+    "medkit",
+    "bandage",
+    "painkillers"
+  ],
+  "WeaponKeys": [
+    "defibrillator"
+  ],
+  "Ammo": [],
+  "Armor": 0,
+  "Outfits": [
+    {
+      "Clothing": [
+        "models/citizen_clothes/jacket/labcoat/labcoat.clothing",
+        "models/citizen_clothes/shirt/polo_shirt/polo_shirt_white.clothing",
+        "models/citizen_clothes/trousers/smarttrousers/trousers.smart.clothing",
+        "models/citizen_clothes/shoes/trainers/trainers.clothing"
+      ]
+    }
+  ],
+  "AvailableClothing": [],
+  "Order": 98,
+  "__references": [],
+  "__version": 0
+}

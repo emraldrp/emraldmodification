@@ -134,6 +134,17 @@
     "es": "Mecánico",
     "pt": "Mecânico"
   },
+  "job.medic.title": {
+    "en": "Medic",
+    "fr": "Médecin",
+    "de": "Sanitäter",
+    "es": "Médico",
+    "pt": "Médico"
+  },
+  "job.medic.description": {
+    "en": "Heal the wounded and revive the fallen with your defibrillator when they call for help.",
+    "fr": "Soigner les blessés et réanimer les morts au défibrillateur quand ils appellent à l'aide."
+  },
   "job.police_chief.title": {
     "en": "Police Chief",
     "fr": "Commissaire",
