@@ -7,11 +7,14 @@ and publish it as your own addon to give your server its own jobs.
 
 ## Contents
 
-| Folder | What |
+Everything is in `Assets/addons/emraldmodification/`: every addon keeps its files in its own folder under
+`addons/`, so they never collide with the game's or another addon's.
+
+| Folder (in `Assets/addons/emraldmodification/`) | What |
 |---|---|
-| `Assets/data/jobs/` | Jobs (`.job`): team, salary, slots, access, weapons, outfits |
-| `Assets/data/teams/` | Teams (`.team`): the groups of jobs shown in the job menu |
-| `Assets/localization/emraldmodification.lang` | Titles and descriptions of the jobs and teams, every language in one file (s&box `.lang` format: key, then one text per language code) |
+| `data/jobs/` | Jobs (`.job`): team, salary, slots, access, weapons, outfits |
+| `data/teams/` | Teams (`.team`): the groups of jobs shown in the job menu |
+| `localization/emraldmodification.lang` | Titles and descriptions of the jobs and teams, every language in one file (s&box `.lang` format: key, then one text per language code) |
 
 A definition's key is its file name (`police_officer.job` is the job `police_officer`). Doors reserved to a job,
 spawn points and other addons refer to jobs and teams by these keys, so keep the names when you edit a file.
@@ -23,8 +26,9 @@ built-in citizen job.
 ## Making your own
 
 1. Copy this repository and open `emraldmodification.sbproj` in the s&box editor.
-2. Change the project's organisation and ident to yours.
-3. Edit, add or remove jobs and teams, and their texts in `Assets/localization/`.
+2. Change the project's organisation and ident to yours, and rename `Assets/addons/emraldmodification/` to your
+   addon's name (update the path in the project's Resources too).
+3. Edit, add or remove jobs and teams, and their texts in `localization/`.
 4. Publish the addon and add it to your server.
 
 ## License
