@@ -43,6 +43,11 @@
   ],
   "AvailableClothing": [],
   "Order": 100,
+  "AgendaKey": "gangsters",
+  "AgendaWriter": false,
+  "TeamChats": [
+    "gangsters"
+  ],
   "__references": [],
   "__version": 0
 }

@@ -18,7 +18,8 @@
   "WeaponKeys": [
     "usp",
     "checker",
-    "stunstick"
+    "stunstick",
+    "radio"
   ],
   "Ammo": [
     {
@@ -41,6 +42,11 @@
   ],
   "AvailableClothing": [],
   "Order": 100,
+  "AgendaKey": "police",
+  "AgendaWriter": false,
+  "TeamChats": [
+    "public_service"
+  ],
   "__references": [],
   "__version": 0
 }

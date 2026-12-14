@@ -30,6 +30,11 @@
   ],
   "AvailableClothing": [],
   "Order": 97,
+  "AgendaKey": "mafia",
+  "AgendaWriter": true,
+  "TeamChats": [
+    "mafia"
+  ],
   "__references": [],
   "__version": 0
 }

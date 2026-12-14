@@ -134,6 +134,17 @@
     "es": "Mecánico",
     "pt": "Mecânico"
   },
+  "job.medic.title": {
+    "en": "Medic",
+    "fr": "Médecin",
+    "de": "Sanitäter",
+    "es": "Médico",
+    "pt": "Médico"
+  },
+  "job.medic.description": {
+    "en": "Heal the wounded and revive the fallen with your defibrillator when they call for help.",
+    "fr": "Soigner les blessés et réanimer les morts au défibrillateur quand ils appellent à l'aide."
+  },
   "job.police_chief.title": {
     "en": "Police Chief",
     "fr": "Commissaire",
@@ -231,5 +242,26 @@
   "team.public.title": {
     "en": "Public",
     "fr": "Public"
+  },
+  "agenda.police.title": {
+    "en": "Police agenda",
+    "fr": "Agenda de la police",
+    "de": "Polizei-Agenda",
+    "es": "Agenda de la policía",
+    "pt": "Agenda da polícia"
+  },
+  "agenda.gangsters.title": {
+    "en": "Gangsters' agenda",
+    "fr": "Agenda des gangsters",
+    "de": "Gangster-Agenda",
+    "es": "Agenda de los gánsteres",
+    "pt": "Agenda dos gângsteres"
+  },
+  "agenda.mafia.title": {
+    "en": "Mafia agenda",
+    "fr": "Agenda de la mafia",
+    "de": "Mafia-Agenda",
+    "es": "Agenda de la mafia",
+    "pt": "Agenda da máfia"
   }
 }

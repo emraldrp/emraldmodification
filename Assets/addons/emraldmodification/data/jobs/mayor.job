@@ -13,7 +13,9 @@
   "AllowedGroups": [],
   "Permission": null,
   "ShopKeys": [],
-  "WeaponKeys": [],
+  "WeaponKeys": [
+    "radio"
+  ],
   "Ammo": [],
   "Armor": 0,
   "Outfits": [
@@ -30,6 +32,11 @@
   ],
   "AvailableClothing": [],
   "Order": 98,
+  "AgendaKey": "police",
+  "AgendaWriter": true,
+  "TeamChats": [
+    "public_service"
+  ],
   "__references": [],
   "__version": 0
 }

@@ -1,36 +1,31 @@
 {
   "TeamKey": "police",
   "Flags": [
-    "police",
-    "police_chief"
+    "police"
   ],
-  "Color": "0.282,0.275,0.847,1",
-  "Salary": 600,
-  "Max": 1,
+  "Color": "0.28235,0.27451,0.84706,1",
+  "Salary": 400,
+  "Max": 7,
   "HasLicense": true,
-  "NeedVote": true,
-  "DemoteOnRespawn": true,
-  "RequiredLevel": 0,
+  "NeedVote": false,
+  "DemoteOnRespawn": false,
+  "RequiredLevel": 1,
   "AllowedGroups": [],
   "Permission": null,
   "ShopKeys": [],
   "WeaponKeys": [
     "usp",
-    "m4a1",
     "checker",
     "batram",
     "stunstick",
     "arrest_stick",
     "unarrest_stick",
-    "keypadcracker"
+    "keypadcracker",
+    "radio"
   ],
   "Ammo": [
     {
       "AmmoKey": "pistol",
-      "Amount": 90
-    },
-    {
-      "AmmoKey": "rifle",
       "Amount": 90
     }
   ],
@@ -41,13 +36,17 @@
       "Clothing": [
         "models/citizen_clothes/shoes/boots/black_boots.clothing",
         "raf.sheriffshirt",
-        "raf.sheriffpants",
-        "models/citizen_clothes/hat/police_hat/police_hat.clothing"
+        "raf.sheriffpants"
       ]
     }
   ],
   "AvailableClothing": [],
-  "Order": 98,
+  "Order": 100,
+  "AgendaKey": "police",
+  "AgendaWriter": false,
+  "TeamChats": [
+    "public_service"
+  ],
   "__references": [],
   "__version": 0
 }

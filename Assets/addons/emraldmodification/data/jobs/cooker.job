@@ -1,5 +1,8 @@
 {
   "TeamKey": "legal",
+  "Flags": [
+    "cook"
+  ],
   "Color": "0.918,0.58,0.122,1",
   "Salary": 150,
   "Max": 2,
@@ -10,8 +13,12 @@
   "AllowedGroups": [],
   "Permission": null,
   "ShopKeys": [
-    "pizza",
     "burger",
+    "pizza",
+    "hotdog",
+    "sandwich",
+    "fries",
+    "coffee",
     "surveillance_camera",
     "surveillance_monitor"
   ],

@@ -6,7 +6,7 @@
   "Ident": "emraldmodification",
   "Schema": 1,
   "IncludeSourceFiles": false,
-  "Resources": "localization/*.lang",
+  "Resources": "addons/emraldmodification/localization/*.lang",
   "PublishUsedAssetsOnly": false,
   "PackageReferences": [],
   "EditorReferences": null,
