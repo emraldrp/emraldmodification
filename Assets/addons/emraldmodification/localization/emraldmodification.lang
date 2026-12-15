@@ -21,6 +21,14 @@
     "en": "A regular citizen trying to make a living in the city.",
     "fr": "Un citoyen ordinaire qui essaie de gagner sa vie en ville."
   },
+  "job.coca_dealer.title": {
+    "en": "Cocaine Dealer",
+    "fr": "Trafiquant de cocaïne"
+  },
+  "job.coca_dealer.description": {
+    "en": "Import and sell cocaine on the streets.",
+    "fr": "Importer et vendre de la cocaïne dans les rues."
+  },
   "job.cooker.title": {
     "en": "Cook",
     "fr": "Cuisinier",
@@ -196,6 +204,14 @@
   "job.thief.description": {
     "en": "Steal from others and live outside the law.",
     "fr": "Voler les autres et vivre en dehors de la loi."
+  },
+  "job.weed_dealer.title": {
+    "en": "Weed Dealer",
+    "fr": "Trafiquant de weed"
+  },
+  "job.weed_dealer.description": {
+    "en": "Grow and sell weed for profit.",
+    "fr": "Cultiver et vendre de la weed pour le profit."
   },
   "team.funs.title": {
     "en": "Fun Jobs",
