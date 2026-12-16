@@ -4,280 +4,616 @@
     "fr": "Banquier",
     "de": "Bankier",
     "es": "Banquero",
-    "pt": "Banqueiro"
+    "pt": "Banqueiro",
+    "pt-br": "Banqueiro",
+    "ru": "Банкир",
+    "pl": "Bankier",
+    "tr": "Bankacı",
+    "zh-cn": "银行家"
   },
   "job.banker.description": {
     "en": "Secure citizens' printers in the bank vault for a cut of their earnings. Hire bodyguards to defend against heists.",
-    "fr": "Sécuriser les printers des citoyens dans le coffre de la banque contre une commission. Embauche des gardes du corps pour défendre la banque des braquages."
+    "fr": "Sécuriser les imprimantes des citoyens dans le coffre de la banque contre une part de leurs gains. Embaucher des gardes du corps pour défendre la banque contre les braquages.",
+    "de": "Verwahre die Gelddrucker der Bürger im Banktresor gegen einen Anteil an ihren Einnahmen. Heuere Leibwächter an, um Überfälle abzuwehren.",
+    "es": "Guarda las impresoras de los ciudadanos en la bóveda del banco a cambio de una parte de sus ganancias. Contrata guardaespaldas para defenderte de los atracos.",
+    "pt-br": "Guarde as impressoras dos cidadãos no cofre do banco em troca de uma parte dos lucros. Contrate guarda-costas para se defender de assaltos.",
+    "ru": "Храните принтеры граждан в банковском хранилище за долю от их дохода. Нанимайте охрану для защиты от ограблений.",
+    "pl": "Przechowuj drukarki obywateli w skarbcu banku w zamian za część ich zysków. Zatrudnij ochroniarzy do obrony przed napadami.",
+    "tr": "Vatandaşların para basma makinelerini kazançlarından pay karşılığında banka kasasında koru. Soygunlara karşı koruma tut.",
+    "zh-cn": "把市民的印钞机存放在银行金库中，从他们的收益中抽成。雇佣保镖抵御抢劫。"
   },
   "job.citizen.title": {
     "en": "Citizen",
     "fr": "Citoyen",
     "de": "Bürger",
     "es": "Ciudadano",
-    "pt": "Cidadão"
+    "pt": "Cidadão",
+    "pt-br": "Cidadão",
+    "ru": "Гражданин",
+    "pl": "Obywatel",
+    "tr": "Vatandaş",
+    "zh-cn": "市民"
   },
   "job.citizen.description": {
     "en": "A regular citizen trying to make a living in the city.",
-    "fr": "Un citoyen ordinaire qui essaie de gagner sa vie en ville."
+    "fr": "Un citoyen ordinaire qui essaie de gagner sa vie en ville.",
+    "de": "Ein gewöhnlicher Bürger, der in der Stadt seinen Lebensunterhalt verdienen will.",
+    "es": "Un ciudadano común que intenta ganarse la vida en la ciudad.",
+    "pt-br": "Um cidadão comum tentando ganhar a vida na cidade.",
+    "ru": "Обычный горожанин, который пытается заработать на жизнь в городе.",
+    "pl": "Zwykły obywatel, który próbuje jakoś zarobić na życie w mieście.",
+    "tr": "Şehirde geçimini sağlamaya çalışan sıradan bir vatandaş.",
+    "zh-cn": "一名在城里努力谋生的普通市民。"
   },
   "job.coca_dealer.title": {
     "en": "Cocaine Dealer",
-    "fr": "Trafiquant de cocaïne"
+    "fr": "Trafiquant de cocaïne",
+    "de": "Kokaindealer",
+    "es": "Traficante de cocaína",
+    "pt-br": "Traficante de cocaína",
+    "ru": "Торговец кокаином",
+    "pl": "Diler kokainy",
+    "tr": "Kokain Satıcısı",
+    "zh-cn": "可卡因贩子"
   },
   "job.coca_dealer.description": {
     "en": "Import and sell cocaine on the streets.",
-    "fr": "Importer et vendre de la cocaïne dans les rues."
+    "fr": "Importer et vendre de la cocaïne dans les rues.",
+    "de": "Importiere Kokain und verkaufe es auf der Straße.",
+    "es": "Importa cocaína y véndela en las calles.",
+    "pt-br": "Importe cocaína e venda nas ruas.",
+    "ru": "Ввозите кокаин и продавайте его на улицах.",
+    "pl": "Sprowadzaj kokainę i sprzedawaj ją na ulicach.",
+    "tr": "Kokain getir ve sokaklarda sat.",
+    "zh-cn": "进口可卡因并在街头贩卖。"
   },
   "job.cooker.title": {
     "en": "Cook",
     "fr": "Cuisinier",
     "de": "Koch",
     "es": "Cocinero",
-    "pt": "Cozinheiro"
+    "pt": "Cozinheiro",
+    "pt-br": "Cozinheiro",
+    "ru": "Повар",
+    "pl": "Kucharz",
+    "tr": "Aşçı",
+    "zh-cn": "厨师"
   },
   "job.cooker.description": {
     "en": "Prepare and sell food to hungry citizens.",
-    "fr": "Préparer et vendre de la nourriture aux citoyens affamés."
+    "fr": "Préparer et vendre de la nourriture aux citoyens affamés.",
+    "de": "Bereite Essen zu und verkaufe es an hungrige Bürger.",
+    "es": "Prepara y vende comida a los ciudadanos hambrientos.",
+    "pt-br": "Prepare e venda comida para cidadãos famintos.",
+    "ru": "Готовьте и продавайте еду голодным горожанам.",
+    "pl": "Przygotowuj i sprzedawaj jedzenie głodnym obywatelom.",
+    "tr": "Aç vatandaşlara yemek hazırla ve sat.",
+    "zh-cn": "为饥饿的市民烹饪并出售食物。"
   },
   "job.gangster.title": {
     "en": "Gangster",
-    "fr": "Gangster"
+    "fr": "Gangster",
+    "de": "Gangster",
+    "es": "Pandillero",
+    "pt-br": "Gângster",
+    "ru": "Гангстер",
+    "pl": "Gangster",
+    "tr": "Gangster",
+    "zh-cn": "帮派分子"
   },
   "job.gangster.description": {
     "en": "Run the streets and do the dirty work for the boss.",
-    "fr": "Faire le sale boulot pour le chef du gang."
+    "fr": "Faire le sale boulot pour le chef du gang.",
+    "de": "Beherrsche die Straßen und erledige die Drecksarbeit für den Boss.",
+    "es": "Controla las calles y haz el trabajo sucio para el jefe.",
+    "pt-br": "Domine as ruas e faça o trabalho sujo para o chefe.",
+    "ru": "Хозяйничайте на улицах и выполняйте грязную работу для босса.",
+    "pl": "Rządź na ulicach i odwalaj brudną robotę dla szefa.",
+    "tr": "Sokaklara hükmet ve patron için kirli işleri yap.",
+    "zh-cn": "混迹街头，替老大干脏活。"
   },
   "job.gangster_boss.title": {
     "en": "Gangster Boss",
-    "fr": "Chef de Gang"
+    "fr": "Chef de gang",
+    "de": "Gangsterboss",
+    "es": "Jefe de pandilla",
+    "pt-br": "Chefe da gangue",
+    "ru": "Главарь банды",
+    "pl": "Szef gangu",
+    "tr": "Çete Lideri",
+    "zh-cn": "帮派老大"
   },
   "job.gangster_boss.description": {
     "en": "Lead a street gang and control territory.",
-    "fr": "Diriger un gang de rue et contrôler le territoire."
+    "fr": "Diriger un gang de rue et contrôler le territoire.",
+    "de": "Führe eine Straßengang an und kontrolliere ein Revier.",
+    "es": "Lidera una pandilla callejera y controla el territorio.",
+    "pt-br": "Lidere uma gangue de rua e controle o território.",
+    "ru": "Возглавляйте уличную банду и контролируйте территорию.",
+    "pl": "Przewódź ulicznemu gangowi i kontroluj teren.",
+    "tr": "Bir sokak çetesine liderlik et ve bölgeyi kontrol et.",
+    "zh-cn": "带领街头帮派，掌控地盘。"
   },
   "job.gunsmith.title": {
     "en": "Gunsmith",
     "fr": "Armurier",
     "de": "Waffenhändler",
     "es": "Armero",
-    "pt": "Armeiro"
+    "pt": "Armeiro",
+    "pt-br": "Armeiro",
+    "ru": "Оружейник",
+    "pl": "Rusznikarz",
+    "tr": "Silah Ustası",
+    "zh-cn": "枪械师"
   },
   "job.gunsmith.description": {
     "en": "Craft and sell weapons and ammunition legally.",
-    "fr": "Fabriquer et vendre des armes et munitions légalement."
+    "fr": "Fabriquer et vendre des armes et munitions légalement.",
+    "de": "Stelle legal Waffen und Munition her und verkaufe sie.",
+    "es": "Fabrica y vende armas y munición de forma legal.",
+    "pt-br": "Fabrique e venda armas e munição legalmente.",
+    "ru": "Легально изготавливайте и продавайте оружие и патроны.",
+    "pl": "Legalnie wytwarzaj i sprzedawaj broń oraz amunicję.",
+    "tr": "Yasal olarak silah ve mühimmat üret ve sat.",
+    "zh-cn": "合法制造并出售武器和弹药。"
   },
   "job.hitman.title": {
     "en": "Hitman",
-    "fr": "Tueur à gage"
+    "fr": "Tueur à gages",
+    "de": "Auftragsmörder",
+    "es": "Sicario",
+    "pt-br": "Assassino de aluguel",
+    "ru": "Киллер",
+    "pl": "Płatny zabójca",
+    "tr": "Kiralık Katil",
+    "zh-cn": "杀手"
   },
   "job.hitman.description": {
     "en": "Get paid to kill people. Players pay you to take out their enemies.",
-    "fr": "Sois payé pour tuer. Les joueurs t'embauchent pour éliminer leurs ennemis."
+    "fr": "Être payé pour tuer : les joueurs t'embauchent pour éliminer leurs ennemis.",
+    "de": "Lass dich fürs Töten bezahlen. Spieler bezahlen dich, um ihre Feinde auszuschalten.",
+    "es": "Cobra por matar. Los jugadores te pagan para eliminar a sus enemigos.",
+    "pt-br": "Seja pago para matar. Os jogadores pagam você para eliminar os inimigos deles.",
+    "ru": "Убивайте за деньги. Игроки платят вам за устранение своих врагов.",
+    "pl": "Zabijaj za pieniądze. Gracze płacą ci za pozbycie się ich wrogów.",
+    "tr": "Para karşılığında adam öldür. Oyuncular düşmanlarını ortadan kaldırman için sana para öder.",
+    "zh-cn": "受雇杀人。其他玩家付钱让你除掉他们的敌人。"
   },
   "job.illegal_gunsmith.title": {
     "en": "Illegal Gunsmith",
     "fr": "Armurier illégal",
     "de": "Illegaler Waffenhändler",
     "es": "Armero ilegal",
-    "pt": "Armeiro ilegal"
+    "pt": "Armeiro ilegal",
+    "pt-br": "Armeiro ilegal",
+    "ru": "Подпольный оружейник",
+    "pl": "Nielegalny rusznikarz",
+    "tr": "Kaçak Silah Ustası",
+    "zh-cn": "非法枪械师"
   },
   "job.illegal_gunsmith.description": {
     "en": "Craft and sell weapons on the black market.",
-    "fr": "Fabriquer et vendre des armes au marché noir."
+    "fr": "Fabriquer et vendre des armes sur le marché noir.",
+    "de": "Stelle Waffen her und verkaufe sie auf dem Schwarzmarkt.",
+    "es": "Fabrica y vende armas en el mercado negro.",
+    "pt-br": "Fabrique e venda armas no mercado negro.",
+    "ru": "Изготавливайте и продавайте оружие на чёрном рынке.",
+    "pl": "Wytwarzaj i sprzedawaj broń na czarnym rynku.",
+    "tr": "Silah üret ve karaborsada sat.",
+    "zh-cn": "制造武器并在黑市出售。"
   },
   "job.mafia.title": {
     "en": "Mafia",
-    "fr": "Mafia"
+    "fr": "Mafia",
+    "de": "Mafioso",
+    "es": "Mafioso",
+    "pt-br": "Mafioso",
+    "ru": "Мафиози",
+    "pl": "Mafiozo",
+    "tr": "Mafya Üyesi",
+    "zh-cn": "黑手党成员"
   },
   "job.mafia.description": {
     "en": "Follow the boss's orders and expand the family's influence.",
-    "fr": "Suivre les ordres du parrain et étendre l'influence de la famille."
+    "fr": "Suivre les ordres du parrain et étendre l'influence de la famille.",
+    "de": "Befolge die Befehle des Paten und vergrößere den Einfluss der Familie.",
+    "es": "Sigue las órdenes del jefe y extiende la influencia de la familia.",
+    "pt-br": "Siga as ordens do chefe e expanda a influência da família.",
+    "ru": "Выполняйте приказы босса и расширяйте влияние семьи.",
+    "pl": "Wykonuj rozkazy szefa i poszerzaj wpływy rodziny.",
+    "tr": "Patronun emirlerine uy ve ailenin nüfuzunu genişlet.",
+    "zh-cn": "听从老大的命令，扩大家族的势力。"
   },
   "job.mafia_boss.title": {
     "en": "Mafia Boss",
-    "fr": "Parrain de la Mafia"
+    "fr": "Parrain de la Mafia",
+    "de": "Mafiaboss",
+    "es": "Jefe de la mafia",
+    "pt-br": "Chefão da máfia",
+    "ru": "Босс мафии",
+    "pl": "Szef mafii",
+    "tr": "Mafya Babası",
+    "zh-cn": "黑手党教父"
   },
   "job.mafia_boss.description": {
     "en": "Lead the mafia organization from the shadows.",
-    "fr": "Diriger l'organisation mafieuse depuis l'ombre."
+    "fr": "Diriger l'organisation mafieuse depuis l'ombre.",
+    "de": "Leite die Mafia aus dem Verborgenen.",
+    "es": "Dirige la mafia desde las sombras.",
+    "pt-br": "Comande a máfia das sombras.",
+    "ru": "Руководите мафией из тени.",
+    "pl": "Kieruj mafią z cienia.",
+    "tr": "Mafya örgütünü gölgelerden yönet.",
+    "zh-cn": "在幕后掌控黑手党组织。"
   },
   "job.mayor.title": {
     "en": "Mayor",
     "fr": "Maire",
     "de": "Bürgermeister",
     "es": "Alcalde",
-    "pt": "Prefeito"
+    "pt": "Prefeito",
+    "pt-br": "Prefeito",
+    "ru": "Мэр",
+    "pl": "Burmistrz",
+    "tr": "Belediye Başkanı",
+    "zh-cn": "市长"
   },
   "job.mayor.description": {
     "en": "Govern the city, create laws and manage public funds.",
-    "fr": "Gouverner la ville, créer des lois et gérer les fonds publics."
+    "fr": "Gouverner la ville, créer des lois et gérer les fonds publics.",
+    "de": "Regiere die Stadt, erlasse Gesetze und verwalte die öffentlichen Gelder.",
+    "es": "Gobierna la ciudad, crea leyes y administra los fondos públicos.",
+    "pt-br": "Governe a cidade, crie leis e administre os fundos públicos.",
+    "ru": "Управляйте городом, принимайте законы и распоряжайтесь городской казной.",
+    "pl": "Rządź miastem, ustanawiaj prawa i zarządzaj funduszami publicznymi.",
+    "tr": "Şehri yönet, yasalar çıkar ve kamu fonlarını idare et.",
+    "zh-cn": "治理城市，制定法律，管理公共资金。"
   },
   "job.mayor_guard.title": {
     "en": "Mayor's Guard",
     "fr": "Garde du maire",
     "de": "Leibwächter des Bürgermeisters",
     "es": "Guardia del alcalde",
-    "pt": "Guarda do prefeito"
+    "pt": "Guarda do prefeito",
+    "pt-br": "Guarda do prefeito",
+    "ru": "Охранник мэра",
+    "pl": "Ochroniarz burmistrza",
+    "tr": "Başkan Koruması",
+    "zh-cn": "市长护卫"
   },
   "job.mayor_guard.description": {
     "en": "Protect the mayor at all costs.",
-    "fr": "Protéger le maire à tout prix."
+    "fr": "Protéger le maire à tout prix.",
+    "de": "Beschütze den Bürgermeister um jeden Preis.",
+    "es": "Protege al alcalde a toda costa.",
+    "pt-br": "Proteja o prefeito a qualquer custo.",
+    "ru": "Защищайте мэра любой ценой.",
+    "pl": "Chroń burmistrza za wszelką cenę.",
+    "tr": "Belediye başkanını ne pahasına olursa olsun koru.",
+    "zh-cn": "不惜一切代价保护市长。"
   },
   "job.mayor_secretary.title": {
     "en": "Mayor's Secretary",
     "fr": "Secrétaire du maire",
     "de": "Sekretär des Bürgermeisters",
     "es": "Secretario del alcalde",
-    "pt": "Secretário do prefeito"
+    "pt": "Secretário do prefeito",
+    "pt-br": "Secretário do prefeito",
+    "ru": "Секретарь мэра",
+    "pl": "Sekretarz burmistrza",
+    "tr": "Başkan Sekreteri",
+    "zh-cn": "市长秘书"
   },
   "job.mayor_secretary.description": {
     "en": "Assist the mayor with administrative duties.",
-    "fr": "Assister le maire dans ses tâches administratives."
+    "fr": "Assister le maire dans ses tâches administratives.",
+    "de": "Unterstütze den Bürgermeister bei der Verwaltungsarbeit.",
+    "es": "Ayuda al alcalde con las tareas administrativas.",
+    "pt-br": "Ajude o prefeito nas tarefas administrativas.",
+    "ru": "Помогайте мэру с административными делами.",
+    "pl": "Pomagaj burmistrzowi w obowiązkach administracyjnych.",
+    "tr": "Belediye başkanına idari işlerde yardım et.",
+    "zh-cn": "协助市长处理行政事务。"
   },
   "job.mechanic.title": {
     "en": "Mechanic",
     "fr": "Mécanicien",
     "de": "Mechaniker",
     "es": "Mecánico",
-    "pt": "Mecânico"
+    "pt": "Mecânico",
+    "pt-br": "Mecânico",
+    "ru": "Механик",
+    "pl": "Mechanik",
+    "tr": "Tamirci",
+    "zh-cn": "修理工"
+  },
+  "job.mechanic.description": {
+    "en": "Inspect cars with your clipboard, then fix dents, lamps, tires, the engine and wheels with your wrench. Parts come out of your cash: bill the owner for each repair.",
+    "fr": "Inspecter les véhicules au bloc-notes, puis réparer bosses, feux, pneus, moteur et roues à la clé à molette. Les pièces sont payées avec tes espèces : à toi de facturer chaque réparation au propriétaire.",
+    "de": "Prüfe Fahrzeuge mit deinem Klemmbrett und repariere Dellen, Lampen, Reifen, Motor und Räder mit deinem Schraubenschlüssel. Die Teile zahlst du aus deinem Bargeld: Stell dem Besitzer jede Reparatur in Rechnung.",
+    "es": "Revisa los vehículos con tu tablilla y repara abolladuras, faros, neumáticos, motor y ruedas con tu llave inglesa. Las piezas se pagan con tu efectivo: cóbrale cada reparación al dueño.",
+    "pt-br": "Examine os veículos com sua prancheta e conserte amassados, faróis, pneus, motor e rodas com sua chave inglesa. As peças saem do seu dinheiro vivo: cobre cada conserto do dono.",
+    "ru": "Осматривайте транспорт планшетом и чините вмятины, фары, шины, двигатель и колёса гаечным ключом. Запчасти оплачиваются из ваших наличных: выставляйте владельцу счёт за каждый ремонт.",
+    "pl": "Sprawdzaj pojazdy z podkładką, a potem naprawiaj kluczem wgniecenia, lampy, opony, silnik i koła. Części kupujesz za własną gotówkę, więc za każdą naprawę wystaw rachunek właścicielowi.",
+    "tr": "Not panonla araçları incele, ardından İngiliz anahtarınla göçükleri, farları, lastikleri, motoru ve tekerlekleri onar. Parçalar kendi nakdinden ödenir: her onarımın ücretini araç sahibinden al.",
+    "zh-cn": "用检查板检查车辆，再用扳手修复凹陷、车灯、轮胎、引擎和车轮。零件费用从你的现金中扣除：每次修理都要向车主收费。"
   },
   "job.medic.title": {
     "en": "Medic",
     "fr": "Médecin",
     "de": "Sanitäter",
     "es": "Médico",
-    "pt": "Médico"
+    "pt": "Médico",
+    "pt-br": "Médico",
+    "ru": "Медик",
+    "pl": "Medyk",
+    "tr": "Doktor",
+    "zh-cn": "医生"
   },
   "job.medic.description": {
     "en": "Heal the wounded and revive the fallen with your defibrillator when they call for help.",
-    "fr": "Soigner les blessés et réanimer les morts au défibrillateur quand ils appellent à l'aide."
+    "fr": "Soigner les blessés et réanimer les morts au défibrillateur quand ils appellent à l'aide.",
+    "de": "Heile Verwundete und belebe Gefallene mit deinem Defibrillator wieder, wenn sie um Hilfe rufen.",
+    "es": "Cura a los heridos y reanima a los caídos con tu desfibrilador cuando pidan ayuda.",
+    "pt-br": "Cure os feridos e reanime os caídos com seu desfibrilador quando pedirem ajuda.",
+    "ru": "Лечите раненых и возвращайте павших к жизни дефибриллятором, когда они зовут на помощь.",
+    "pl": "Lecz rannych i reanimuj poległych defibrylatorem, gdy wezwą pomocy.",
+    "tr": "Yaralıları iyileştir, yardım çağıran düşmüş oyuncuları defibrilatörünle hayata döndür.",
+    "zh-cn": "治疗伤员，在倒下的人呼救时用除颤器将其救活。"
   },
   "job.police_chief.title": {
     "en": "Police Chief",
     "fr": "Commissaire",
-    "de": "Kommissar",
-    "es": "Comisario",
-    "pt": "Comissário"
+    "de": "Polizeichef",
+    "es": "Jefe de policía",
+    "pt": "Comissário",
+    "pt-br": "Chefe de polícia",
+    "ru": "Начальник полиции",
+    "pl": "Komendant policji",
+    "tr": "Emniyet Müdürü",
+    "zh-cn": "警察局长"
   },
   "job.police_chief.description": {
     "en": "Lead the police force and maintain order in the city.",
-    "fr": "Diriger la police et maintenir l'ordre dans la ville."
+    "fr": "Diriger la police et maintenir l'ordre dans la ville.",
+    "de": "Führe die Polizei an und sorge für Ordnung in der Stadt.",
+    "es": "Dirige a la policía y mantén el orden en la ciudad.",
+    "pt-br": "Comande a polícia e mantenha a ordem na cidade.",
+    "ru": "Руководите полицией и поддерживайте порядок в городе.",
+    "pl": "Dowódź policją i utrzymuj porządek w mieście.",
+    "tr": "Polis teşkilatını yönet ve şehirde düzeni sağla.",
+    "zh-cn": "领导警队，维护城市秩序。"
   },
   "job.police_officer.title": {
     "en": "Police Officer",
     "fr": "Policier",
     "de": "Polizist",
     "es": "Policía",
-    "pt": "Policial"
+    "pt": "Policial",
+    "pt-br": "Policial",
+    "ru": "Полицейский",
+    "pl": "Policjant",
+    "tr": "Polis Memuru",
+    "zh-cn": "警员"
   },
   "job.police_officer.description": {
     "en": "Enforce the law and protect citizens from criminals.",
-    "fr": "Faire respecter la loi et protéger les citoyens des criminels."
+    "fr": "Faire respecter la loi et protéger les citoyens des criminels.",
+    "de": "Setze das Gesetz durch und schütze die Bürger vor Kriminellen.",
+    "es": "Haz cumplir la ley y protege a los ciudadanos de los criminales.",
+    "pt-br": "Faça cumprir a lei e proteja os cidadãos dos criminosos.",
+    "ru": "Следите за соблюдением закона и защищайте граждан от преступников.",
+    "pl": "Egzekwuj prawo i chroń obywateli przed przestępcami.",
+    "tr": "Yasaları uygula ve vatandaşları suçlulardan koru.",
+    "zh-cn": "执行法律，保护市民免受罪犯侵害。"
   },
   "job.police_sergeant.title": {
     "en": "Police Sergeant",
     "fr": "Sergent de police",
     "de": "Polizeisergeant",
     "es": "Sargento de policía",
-    "pt": "Sargento de polícia"
+    "pt": "Sargento de polícia",
+    "pt-br": "Sargento de polícia",
+    "ru": "Сержант полиции",
+    "pl": "Sierżant policji",
+    "tr": "Polis Çavuşu",
+    "zh-cn": "警长"
   },
   "job.police_sergeant.description": {
     "en": "Mid-rank officer authorized to carry submachine guns and lead small patrols.",
-    "fr": "Officier de rang intermédiaire autorisé à porter une mitraillette et à diriger de petites patrouilles."
+    "fr": "Officier de rang intermédiaire autorisé à porter une mitraillette et à diriger de petites patrouilles.",
+    "de": "Polizist mittleren Rangs, der Maschinenpistolen tragen und kleine Streifen anführen darf.",
+    "es": "Oficial de rango medio autorizado a portar subfusiles y dirigir pequeñas patrullas.",
+    "pt-br": "Policial de patente intermediária autorizado a portar submetralhadoras e liderar pequenas patrulhas.",
+    "ru": "Офицер среднего звена с правом носить пистолет-пулемёт и командовать небольшими патрулями.",
+    "pl": "Funkcjonariusz średniego stopnia, który może nosić pistolety maszynowe i dowodzić małymi patrolami.",
+    "tr": "Hafif makineli tüfek taşıma ve küçük devriyelere liderlik etme yetkisi olan orta rütbeli polis.",
+    "zh-cn": "中级警官，可携带冲锋枪并带领小型巡逻队。"
   },
   "job.securityguard.title": {
     "en": "Security Guard",
     "fr": "Agent de sécurité",
     "de": "Sicherheitsbeamter",
     "es": "Guardia de seguridad",
-    "pt": "Segurança"
+    "pt": "Segurança",
+    "pt-br": "Segurança",
+    "ru": "Охранник",
+    "pl": "Ochroniarz",
+    "tr": "Güvenlik Görevlisi",
+    "zh-cn": "保安"
   },
   "job.securityguard.description": {
     "en": "Protect buildings and businesses from intruders.",
-    "fr": "Protéger les bâtiments et commerces contre les intrus."
+    "fr": "Protéger les bâtiments et commerces contre les intrus.",
+    "de": "Schütze Gebäude und Geschäfte vor Eindringlingen.",
+    "es": "Protege edificios y negocios de los intrusos.",
+    "pt-br": "Proteja prédios e comércios contra invasores.",
+    "ru": "Охраняйте здания и предприятия от посторонних.",
+    "pl": "Chroń budynki i firmy przed intruzami.",
+    "tr": "Binaları ve işletmeleri davetsiz misafirlere karşı koru.",
+    "zh-cn": "保护建筑和商铺免受入侵者侵扰。"
   },
   "job.thief.title": {
     "en": "Thief",
-    "fr": "Voleur"
+    "fr": "Voleur",
+    "de": "Dieb",
+    "es": "Ladrón",
+    "pt-br": "Ladrão",
+    "ru": "Вор",
+    "pl": "Złodziej",
+    "tr": "Hırsız",
+    "zh-cn": "小偷"
   },
   "job.thief.description": {
     "en": "Steal from others and live outside the law.",
-    "fr": "Voler les autres et vivre en dehors de la loi."
+    "fr": "Voler les autres et vivre en dehors de la loi.",
+    "de": "Bestiehl andere und lebe außerhalb des Gesetzes.",
+    "es": "Roba a los demás y vive al margen de la ley.",
+    "pt-br": "Roube dos outros e viva à margem da lei.",
+    "ru": "Обкрадывайте других и живите вне закона.",
+    "pl": "Okradaj innych i żyj poza prawem.",
+    "tr": "Başkalarından çal ve kanun dışı yaşa.",
+    "zh-cn": "偷窃他人财物，过着法外生活。"
   },
   "job.weed_dealer.title": {
     "en": "Weed Dealer",
-    "fr": "Trafiquant de weed"
+    "fr": "Trafiquant de weed",
+    "de": "Grasdealer",
+    "es": "Traficante de marihuana",
+    "pt-br": "Traficante de maconha",
+    "ru": "Торговец травкой",
+    "pl": "Diler marihuany",
+    "tr": "Ot Satıcısı",
+    "zh-cn": "大麻贩子"
   },
   "job.weed_dealer.description": {
     "en": "Grow and sell weed for profit.",
-    "fr": "Cultiver et vendre de la weed pour le profit."
+    "fr": "Cultiver et vendre de la weed pour en tirer profit.",
+    "de": "Baue Gras an und verkaufe es mit Gewinn.",
+    "es": "Cultiva y vende marihuana para obtener ganancias.",
+    "pt-br": "Cultive e venda maconha para lucrar.",
+    "ru": "Выращивайте и продавайте травку ради прибыли.",
+    "pl": "Uprawiaj i sprzedawaj marihuanę dla zysku.",
+    "tr": "Ot yetiştir ve kârına sat.",
+    "zh-cn": "种植并贩卖大麻牟利。"
   },
   "team.funs.title": {
     "en": "Fun Jobs",
     "fr": "Métiers amusants",
-    "de": "Spaß-Berufe",
+    "de": "Spaß-Jobs",
     "es": "Trabajos divertidos",
-    "pt": "Profissões divertidas"
+    "pt": "Profissões divertidas",
+    "pt-br": "Profissões divertidas",
+    "ru": "Весёлые профессии",
+    "pl": "Zabawne prace",
+    "tr": "Eğlenceli Meslekler",
+    "zh-cn": "娱乐职业"
   },
   "team.government.title": {
     "en": "Government",
     "fr": "Gouvernement",
     "de": "Regierung",
     "es": "Gobierno",
-    "pt": "Governo"
+    "pt": "Governo",
+    "pt-br": "Governo",
+    "ru": "Правительство",
+    "pl": "Władze",
+    "tr": "Hükümet",
+    "zh-cn": "政府"
   },
   "team.illegal.title": {
     "en": "Illegal Jobs",
     "fr": "Métiers illégaux",
-    "de": "Illegale Berufe",
+    "de": "Illegale Jobs",
     "es": "Trabajos ilegales",
-    "pt": "Profissões ilegais"
+    "pt": "Profissões ilegais",
+    "pt-br": "Profissões ilegais",
+    "ru": "Нелегальные профессии",
+    "pl": "Nielegalne prace",
+    "tr": "Yasa Dışı Meslekler",
+    "zh-cn": "非法职业"
   },
   "team.legal.title": {
     "en": "Legal Jobs",
-    "fr": "Légaux",
-    "de": "Legale Berufe",
+    "fr": "Métiers légaux",
+    "de": "Legale Jobs",
     "es": "Trabajos legales",
-    "pt": "Profissões legais"
+    "pt": "Profissões legais",
+    "pt-br": "Profissões legais",
+    "ru": "Легальные профессии",
+    "pl": "Legalne prace",
+    "tr": "Yasal Meslekler",
+    "zh-cn": "合法职业"
   },
   "team.orgs.title": {
     "en": "Organizations",
     "fr": "Organisations",
     "de": "Organisationen",
     "es": "Organizaciones",
-    "pt": "Organizações"
+    "pt": "Organizações",
+    "pt-br": "Organizações",
+    "ru": "Организации",
+    "pl": "Organizacje",
+    "tr": "Örgütler",
+    "zh-cn": "组织"
   },
   "team.police.title": {
     "en": "Public Services",
     "fr": "Services publics",
     "de": "Öffentliche Dienste",
     "es": "Servicios públicos",
-    "pt": "Serviços públicos"
+    "pt": "Serviços públicos",
+    "pt-br": "Serviços públicos",
+    "ru": "Госслужбы",
+    "pl": "Służby publiczne",
+    "tr": "Kamu Hizmetleri",
+    "zh-cn": "公共服务"
   },
   "team.public.title": {
     "en": "Public",
-    "fr": "Public"
+    "fr": "Public",
+    "de": "Öffentlich",
+    "es": "Público",
+    "pt-br": "Público",
+    "ru": "Общие",
+    "pl": "Publiczne",
+    "tr": "Genel",
+    "zh-cn": "公共"
   },
   "agenda.police.title": {
     "en": "Police agenda",
     "fr": "Agenda de la police",
     "de": "Polizei-Agenda",
     "es": "Agenda de la policía",
-    "pt": "Agenda da polícia"
+    "pt": "Agenda da polícia",
+    "pt-br": "Agenda da polícia",
+    "ru": "Повестка полиции",
+    "pl": "Agenda policji",
+    "tr": "Polis Gündemi",
+    "zh-cn": "警方议程"
   },
   "agenda.gangsters.title": {
     "en": "Gangsters' agenda",
     "fr": "Agenda des gangsters",
     "de": "Gangster-Agenda",
-    "es": "Agenda de los gánsteres",
-    "pt": "Agenda dos gângsteres"
+    "es": "Agenda de los pandilleros",
+    "pt": "Agenda dos gângsteres",
+    "pt-br": "Agenda dos gângsteres",
+    "ru": "Повестка гангстеров",
+    "pl": "Agenda gangsterów",
+    "tr": "Gangster Gündemi",
+    "zh-cn": "帮派议程"
   },
   "agenda.mafia.title": {
     "en": "Mafia agenda",
     "fr": "Agenda de la mafia",
     "de": "Mafia-Agenda",
     "es": "Agenda de la mafia",
-    "pt": "Agenda da máfia"
+    "pt": "Agenda da máfia",
+    "pt-br": "Agenda da máfia",
+    "ru": "Повестка мафии",
+    "pl": "Agenda mafii",
+    "tr": "Mafya Gündemi",
+    "zh-cn": "黑手党议程"
   }
 }
