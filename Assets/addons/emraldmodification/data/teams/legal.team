@@ -7,7 +7,8 @@
     "red_printer",
     "yellow_printer",
     "printer_battery",
-    "printer_fan"
+    "printer_fan",
+    "printer_antenna"
   ],
   "Order": 2,
   "__references": [],
