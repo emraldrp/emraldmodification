@@ -26,6 +26,7 @@
     "purple_printer",
     "printer_battery",
     "printer_fan",
+    "printer_antenna",
     "surveillance_camera",
     "surveillance_monitor"
   ],
