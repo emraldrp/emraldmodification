@@ -1,5 +1,5 @@
 {
-  "TeamKey": "illegal",
+  "TeamKey": "criminals",
   "Color": "0.659,0,0,1",
   "Salary": 50,
   "Max": 2,
@@ -9,16 +9,7 @@
   "RequiredLevel": 0,
   "AllowedGroups": [],
   "Permission": null,
-  "ShopKeys": [
-    "blue_printer",
-    "red_printer",
-    "green_printer",
-    "yellow_printer",
-    "purple_printer",
-    "printer_battery",
-    "printer_fan",
-    "printer_antenna"
-  ],
+  "ShopKeys": [],
   "WeaponKeys": [
     "lockpick",
     "keypadcracker"

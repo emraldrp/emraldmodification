@@ -13,7 +13,7 @@ Everything is in `Assets/addons/emraldmodification/`: every addon keeps its file
 | Folder (in `Assets/addons/emraldmodification/`) | What |
 |---|---|
 | `data/jobs/` | Jobs (`.job`): team, salary, slots, access, weapons, outfits |
-| `data/teams/` | Teams (`.team`): the groups of jobs shown in the job menu |
+| `data/teams/` | Teams (`.team`): the groups of jobs shown in the job menu; a team with a parent (the police) shows in its parent's group (the public services) |
 | `localization/emraldmodification.lang` | Titles and descriptions of the jobs and teams, every language in one file (s&box `.lang` format: key, then one text per language code) |
 
 A definition's key is its file name (`police_officer.job` is the job `police_officer`). Doors reserved to a job,

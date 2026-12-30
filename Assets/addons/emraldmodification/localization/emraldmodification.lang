@@ -521,31 +521,31 @@
     "tr": "Hükümet",
     "zh-cn": "政府"
   },
-  "team.illegal.title": {
-    "en": "Illegal Jobs",
-    "fr": "Métiers illégaux",
-    "de": "Illegale Jobs",
-    "es": "Trabajos ilegales",
-    "pt": "Profissões ilegais",
-    "pt-br": "Profissões ilegais",
-    "ru": "Нелегальные профессии",
-    "pl": "Nielegalne prace",
-    "tr": "Yasa Dışı Meslekler",
-    "zh-cn": "非法职业"
+  "team.criminals.title": {
+    "en": "Criminals",
+    "fr": "Criminels",
+    "de": "Kriminelle",
+    "es": "Criminales",
+    "pt": "Criminosos",
+    "pt-br": "Criminosos",
+    "ru": "Преступники",
+    "pl": "Przestępcy",
+    "tr": "Suçlular",
+    "zh-cn": "罪犯"
   },
-  "team.legal.title": {
-    "en": "Legal Jobs",
-    "fr": "Métiers légaux",
-    "de": "Legale Jobs",
-    "es": "Trabajos legales",
-    "pt": "Profissões legais",
-    "pt-br": "Profissões legais",
-    "ru": "Легальные профессии",
-    "pl": "Legalne prace",
-    "tr": "Yasal Meslekler",
-    "zh-cn": "合法职业"
+  "team.citizens.title": {
+    "en": "Citizens",
+    "fr": "Citoyens",
+    "de": "Bürger",
+    "es": "Ciudadanos",
+    "pt": "Cidadãos",
+    "pt-br": "Cidadãos",
+    "ru": "Граждане",
+    "pl": "Obywatele",
+    "tr": "Vatandaşlar",
+    "zh-cn": "市民"
   },
-  "team.orgs.title": {
+  "team.organizations.title": {
     "en": "Organizations",
     "fr": "Organisations",
     "de": "Organisationen",
@@ -558,6 +558,18 @@
     "zh-cn": "组织"
   },
   "team.police.title": {
+    "en": "Police",
+    "fr": "Police",
+    "de": "Polizei",
+    "es": "Policía",
+    "pt": "Polícia",
+    "pt-br": "Polícia",
+    "ru": "Полиция",
+    "pl": "Policja",
+    "tr": "Polis",
+    "zh-cn": "警察"
+  },
+  "team.public_services.title": {
     "en": "Public Services",
     "fr": "Services publics",
     "de": "Öffentliche Dienste",
@@ -568,6 +580,18 @@
     "pl": "Służby publiczne",
     "tr": "Kamu Hizmetleri",
     "zh-cn": "公共服务"
+  },
+  "team.shops.title": {
+    "en": "Businesses",
+    "fr": "Commerces",
+    "de": "Geschäfte",
+    "es": "Comercios",
+    "pt": "Comércios",
+    "pt-br": "Comércios",
+    "ru": "Бизнес",
+    "pl": "Firmy",
+    "tr": "İşletmeler",
+    "zh-cn": "商业"
   },
   "team.public.title": {
     "en": "Public",
