@@ -1,5 +1,6 @@
 {
   "Color": "0.282,0.275,0.847,1",
+  "AllowTaxes": true,
   "ShopKeys": [],
   "Order": 4,
   "__references": [],

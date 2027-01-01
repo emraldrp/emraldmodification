@@ -1,5 +1,6 @@
 {
   "Color": "0.208,0.651,0.349,1",
+  "AllowTaxes": true,
   "ShopKeys": [
     "blue_printer",
     "green_printer",

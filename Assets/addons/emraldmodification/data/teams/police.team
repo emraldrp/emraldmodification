@@ -1,6 +1,7 @@
 {
   "Color": "0.282,0.275,0.847,1",
   "ParentKey": "public_services",
+  "AllowTaxes": true,
   "ShopKeys": [],
   "Order": 1,
   "__references": [],
